@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Laut Bercerita</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- OPENING -->
+  <section class="opening">
+    <h1>Laut Bercerita</h1>
+    <p class="subtitle">Tentang suara yang pernah ada</p>
+    <button onclick="ubahCerita()">Baca</button>
+  </section>
+
+  <!-- INTERACTIVE TEXT -->
+  <section class="interactive">
+    <p id="teks">
+      Klik tombol di atas untuk memulai cerita.
+    </p>
+  </section>
+
+  <!-- CONTENT -->
+  <section class="content">
+    <p>
+      Novel <em>Laut Bercerita</em> karya Leila S. Chudori
+      menceritakan tentang kehilangan yang tidak pernah diberi penjelasan,
+      dan ingatan yang harus terus dijaga.
+    </p>
+
+    <p>
+      Ini adalah cerita tentang mereka yang dipaksa diam,
+      dan tentang orang-orang yang menunggu tanpa kepastian.
+    </p>
+  </section>
+
+  <section class="content">
+    <p>
+      Laut Biru menjadi simbol dari suara yang hilang.
+      Bukan karena ia tidak penting,
+      tetapi karena kebenaran sering kali dianggap berbahaya.
+    </p>
+  </section>
+
+  <section class="content quote">
+    <p>
+      Beberapa cerita tidak pernah selesai.  
+      Mereka hanya menunggu untuk diingat.
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Web interpretatif — bukan kutipan teks novel</p>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    const cerita = [
+      "Laut menyimpan suara yang tak pernah sampai ke darat.",
+      "Ada nama-nama yang hilang, tapi tidak pernah benar-benar pergi.",
+      "Ingatan adalah bentuk perlawanan yang paling sunyi."
+    ];
+
+    let index = 0;
+
+    function ubahCerita() {
+      document.getElementById("teks").innerText = cerita[index];
+      index = (index + 1) % cerita.length;
+    }
+  </script>
+
+</body>
+</html>
